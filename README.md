@@ -23,8 +23,8 @@ Two cozy, retro-style Christmas visual animations built with **Python**, **Pygam
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/](https://github.com/)<oshadhaharusha>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone [https://github.com/](https://github.com/)oshadhaharusha/python-christmas-animations.git
+   cd python-christmas-animations
    ```
 
 2. **Install dependencies**
